@@ -5,6 +5,15 @@
 		<link>https://businessinsider.com.pl/</link>
 		<description>Zbiorczy RSS Business Insider Polska</description>
 		<item>
+			<title>Dane demograficzne z USA niepokoją ekonomistów. Są najgorsze od 80 lat</title>
+			<link>https://businessinsider.com.pl/gospodarka/fatalne-dane-demograficzne-z-usa-najgorsze-od-80-lat/08qlv3h</link>
+			<description>Ekonomiści i analitycy rynkowi coraz bardziej obawiają się konsekwencji starzenia się amerykańskiego społeczeństwa. W minionym roku wzrost liczby ludności USA był najwolniejszy od czasów II wojny światowej — wynika z danych urzędu statystycznego. Stany Zjednoczone mogą mieć trudności z utrzymaniem coraz większej liczby seniorów, co będzie wywierać presję na wzrost gospodarczy i rynek pracy.</description>
+			<guid isPermaLink="false">223b84a3-36a1-4ed5-833f-e935c787f1fc</guid>
+			<pubDate>Thu, 31 Dec 2026 21:00:00 GMT</pubDate>
+			<category>gospodarka</category>
+			<enclosure url="https://cdn.businessinsider.com.pl/1/bdBk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy8xNWEwZjdjY2E0NzRiZmQwMzgwN2M4ZGY5YzI0MTM1NS5qcGeSlQMAzQPOzRVBzQv3kwXNCWDNBkDeAAKhMAehMQQ" type="image/jpeg" length="0"/>
+		</item>
+		<item>
 			<title>15 krajów z najwyższym wskaźnikiem urodzeń na świecie i 15 z najniższym. Tak wypada Polska [RANKING]</title>
 			<link>https://businessinsider.com.pl/lifestyle/ile-dzieci-rodzi-sie-na-swiecie-tak-wypada-polska-ranking/nhfw2qp</link>
 			<description>Grupa Banku Światowego zebrała dane dotyczące wskaźników urodzeń we wszystkich krajach. Najwyższe wskaźniki odnotowano w państwach Afryki, a najniższe — w krajach Europy i Azji. Polska ma powody do zmartwień.</description>
@@ -2885,15 +2894,6 @@ Rozmowa dotyczyła doświadczeń projektów PGE Baltica, magazynu energii w Żar
 			<pubDate>Tue, 22 Dec 2026 05:00:00 GMT</pubDate>
 			<category>prawo</category>
 			<enclosure url="https://cdn.businessinsider.com.pl/1/bUHk9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9iN2Y1NDI4Yjk0MDIxYTIwNWRiNGUyMmM2NzEwNjc4MS5wbmeSlQMAZ80GAM0DYJMFzQlgzQZA3gACoTAHoTEE" type="image/jpeg" length="0"/>
-		</item>
-		<item>
-			<title>Koniec kompromisów między SaaS a Open Source? O nowym podejściu do technologii e-commerce</title>
-			<link>https://businessinsider.com.pl/biznes/selesto-zmienia-polski-e-commerce-tak-zdobyli-segment-enterprise/6gjdm7p</link>
-			<description>Dziesięć lat temu zaczynali od małych sklepów. Dziś oferują silnik gotowy na największe katalogi produktów, wiele magazynów, złożone integracje i skoki ruchu podczas. Jak polska platforma Selesto przeszła drogę od obsługi niewielkich e-commerce do wymagań segmentu Enterprise i dlaczego zaawansowana technologia nie musi być zarezerwowana dla największych? O tym rozmawiamy z Rafałem Słomą, Business Development Managerem w Selesto.</description>
-			<guid isPermaLink="false">b0116d3c-967d-4fa8-805b-f1c6da031a57</guid>
-			<pubDate>Mon, 21 Dec 2026 23:00:00 GMT</pubDate>
-			<category>biznes</category>
-			<enclosure url="https://cdn.businessinsider.com.pl/1/tq4k9lBaHR0cHM6Ly9vY2RuLmV1L3B1bHNjbXMvTURBXy9kOTM2NGE3M2E5MTExZjk4MWNkZTU3MzQ1Y2NkNTVkYi5qcGeSlQMAAM0HgM0EOJMFzQlgzQZA3gACoTAHoTEE" type="image/jpeg" length="0"/>
 		</item>
 	</channel>
 </rss>
